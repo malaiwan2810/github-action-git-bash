@@ -18,8 +18,8 @@ jobs:
       run: |
         echo "#!/bin/bash" > my_action_script.sh
         echo "echo '--- Project Get Up Action Started! ---'" >> my_action_script.sh
-        echo "echo 'Hello from the custom bash script in GitHub Actions!'" >> my_action_script.sh
+        echo "echo 'Mission Accomplished! Testing New Code New'" >> my_action_script.sh
         echo "date" >> my_action_script.sh
         echo "echo '----------------------------------------'" >> my_action_script.sh
         chmod +x my_action_script.sh
-        ./my_action_script.sh
+        ./my_action_script.sh 
