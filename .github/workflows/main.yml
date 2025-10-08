@@ -1,0 +1,25 @@
+name: Run My Bash Script
+
+on:
+  push:
+    branches: [ "main", "master", "v1" ] # เราเพิ่ม "v1" เผื่อไว้ให้รันใน Branch ปัจจุบันด้วย
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+      
+    - name: Set up bash environment
+      run: echo "Starting the Project Get Up Action..." 
+      
+    # คำสั่งนี้จะสร้างไฟล์ Bash Script (my_action_script.sh) บน GitHub Runner ทันที
+    - name: Create and Execute my script
+      run: |
+        echo "#!/bin/bash" > my_action_script.sh
+        echo "echo '--- Project Get Up Action Started! ---'" >> my_action_script.sh
+        echo "echo 'Hello from the custom bash script in GitHub Actions!'" >> my_action_script.sh
+        echo "date" >> my_action_script.sh
+        echo "echo '----------------------------------------'" >> my_action_script.sh
+        chmod +x my_action_script.sh
+        ./my_action_script.sh
