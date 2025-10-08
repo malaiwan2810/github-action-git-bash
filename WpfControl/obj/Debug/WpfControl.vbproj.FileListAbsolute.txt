@@ -1,0 +1,2 @@
+C:\Users\MALIBAN243\source\repos\malaiwan2810\github-action-git-bash\WpfControl\obj\Debug\WpfControl.vbproj.AssemblyReference.cache
+C:\Users\MALIBAN243\source\repos\malaiwan2810\github-action-git-bash\WpfControl\obj\Debug\WpfControl_MarkupCompile.cache
